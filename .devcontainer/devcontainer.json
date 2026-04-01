@@ -1,0 +1,30 @@
+{
+  "name": "IB CS Java",
+  "image": "mcr.microsoft.com/devcontainers/java:17",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "vscjava.vscode-java-pack"
+      ],
+      "settings": {
+        "editor.fontSize": 14,
+        "editor.tabSize": 4,
+        "editor.formatOnSave": true,
+        "java.debug.settings.console": "integratedTerminal",
+        "java.project.sourcePaths": ["src"],
+        "java.project.outputPath": "out",
+        "java.test.config": {
+          "sourcePaths": ["tests"]
+        },
+        "files.exclude": {
+          "out/": true,
+          ".devcontainer/": true
+        }
+      }
+    },
+    "codespaces": {
+      "openFiles": ["src/RefactorGrades.java"]
+    }
+  },
+  "postCreateCommand": "echo '✅ Java 17 ready — open src/ to start coding. Run ./run-tests.sh to check your work.'"
+}
