@@ -1,5 +1,5 @@
 /**
- * MathUtils — Challenge Exercise
+ * MathUtils: Challenge Exercise
  *
  * Practice boolean returns, array parameters, and multi-method programs.
  * Complete each method, then run MethodsTest.java to check your work.

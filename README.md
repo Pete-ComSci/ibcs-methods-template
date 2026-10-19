@@ -1,6 +1,6 @@
 # Methods & Modularization
 
-IB Computer Science -- B2.3.4
+IB Computer Science: B2.3.4
 
 ## Files to Complete
 

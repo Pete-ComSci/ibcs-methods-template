@@ -1,17 +1,17 @@
 import java.util.Scanner;
 
 /**
- * RefactorGrades — In-Class Refactoring Activity
+ * RefactorGrades: In-Class Refactoring Activity
  *
  * This program works but ALL the code is crammed into main.
  * Your job: extract methods to make it modular and readable.
  *
- * Step 1: Extract printSeparator() — a void method with no parameters
- * Step 2: Extract calculateAverage(int[] grades) — returns a double
- * Step 3: Extract findMax(int[] grades) — returns an int
- * Step 4: Extract findMin(int[] grades) — returns an int
- * Step 5: Extract printGrades(String[] names, int[] grades) — void with array params
- * Step 6: Extract searchStudent(String[] names, String target) — returns an int index
+ * Step 1: Extract printSeparator(), a void method with no parameters
+ * Step 2: Extract calculateAverage(int[] grades), which returns a double
+ * Step 3: Extract findMax(int[] grades), which returns an int
+ * Step 4: Extract findMin(int[] grades), which returns an int
+ * Step 5: Extract printGrades(String[] names, int[] grades), a void method with array parameters
+ * Step 6: Extract searchStudent(String[] names, String target), which returns an int index
  *
  * After refactoring, main should read like a high-level summary.
  * Run MethodsTest.java to verify your methods work correctly.

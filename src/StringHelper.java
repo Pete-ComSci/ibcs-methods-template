@@ -1,5 +1,5 @@
 /**
- * StringHelper — Extension Exercise
+ * StringHelper: Extension Exercise
  *
  * Practice methods with String parameters, return values,
  * and methods calling other methods.

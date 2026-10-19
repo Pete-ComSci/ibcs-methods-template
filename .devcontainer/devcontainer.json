@@ -26,5 +26,5 @@
       "openFiles": ["src/RefactorGrades.java"]
     }
   },
-  "postCreateCommand": "echo '✅ Java 17 ready — open src/ to start coding. Run ./run-tests.sh to check your work.'"
+  "postCreateCommand": "echo '✅ Java 17 ready. Open src/ to start coding. Run ./run-tests.sh to check your work.'"
 }

@@ -1,5 +1,5 @@
 /**
- * TemperatureConverter — Core Exercise
+ * TemperatureConverter: Core Exercise
  *
  * Practice writing methods that take a parameter and return a value.
  * Complete each method, then run MethodsTest.java to check your work.
