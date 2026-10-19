@@ -32,8 +32,11 @@ public class StringHelper {
     /**
      * Return the string with the first letter of each word capitalised
      * and all other letters in lowercase. Words are separated by spaces.
+     * Characters that are not letters (digits, punctuation) stay as they are.
+     * Hint: Character.toUpperCase(c) and Character.toLowerCase(c) do this safely.
      * Example: toTitleCase("hello world") returns "Hello World"
      * Example: toTitleCase("jAVA IS FUN") returns "Java Is Fun"
+     * Example: toTitleCase("2 cats, 3 dogs") returns "2 Cats, 3 Dogs"
      */
     public static String toTitleCase(String text) {
         // TODO

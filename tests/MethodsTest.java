@@ -156,6 +156,12 @@ public class MethodsTest {
     }
 
     @Test
+    void string_toTitleCase_keepsNonLetters() {
+        assertEquals("2 Cats, 3 Dogs", StringHelper.toTitleCase("2 cats, 3 dogs"),
+            "digits and punctuation must not change");
+    }
+
+    @Test
     void string_maskString_long() {
         assertEquals("******7890", StringHelper.maskString("1234567890"));
     }

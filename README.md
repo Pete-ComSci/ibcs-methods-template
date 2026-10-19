@@ -19,7 +19,7 @@ In the Codespaces Terminal:
 ./run-tests.sh
 ```
 
-This compiles all files and runs `MethodsTest.java` (34 tests total).
+This compiles all files and runs `MethodsTest.java` (35 tests total).
 
 ## Tips
 
