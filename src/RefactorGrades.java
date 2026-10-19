@@ -87,7 +87,7 @@ public class RefactorGrades {
     // === YOUR EXTRACTED METHODS GO HERE ===
 
     /**
-     * Print a line of 32 '=' characters.
+     * Print a line of 40 '~' characters.
      */
     public static void printSeparator() {
         // TODO: Move the separator logic here
